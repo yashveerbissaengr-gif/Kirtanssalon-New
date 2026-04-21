@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 100% 98%;
+    --foreground: 156 100% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 156 100% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 156 100% 10%;
+    --primary: 156 100% 10%;
+    --primary-foreground: 40 100% 98%;
+    --secondary: 156 100% 10%;
+    --secondary-foreground: 40 100% 98%;
+    --muted: 156 10% 95%;
+    --muted-foreground: 156 10% 40%;
+    --accent: 40 30% 90%;
+    --accent-foreground: 156 100% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 40 100% 98%;
+    --border: 156 100% 10% / 0.1;
+    --input: 156 100% 10% / 0.1;
+    --ring: 156 100% 10%;
+    --radius: 2.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-brand-cream text-brand-forest antialiased;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  }
+}
+
+/* CUSTOM PREMIUM SCROLLBAR */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #01322020;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #01322040;
+}
+
+/* ASYMMETRICAL GRID UTILITIES */
+.fluid-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: clamp(1rem, 5vw, 4rem);
+}
+
+/* NOISE TEXTURE */
+.bg-noise {
+  background-image: url('https://www.transparenttextures.com/patterns/natural-paper.png');
+}
+
+.font-serif {
+  font-family: var(--font-playfair), serif;
+}
+
+.font-sans {
+  font-family: var(--font-inter), sans-serif;
+}

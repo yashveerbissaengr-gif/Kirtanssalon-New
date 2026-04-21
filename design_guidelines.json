@@ -1,0 +1,123 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "colors": {
+    "background": {
+      "default": "#0a0a0c",
+      "paper": "#141417",
+      "surface": "#1c1c21"
+    },
+    "text": {
+      "primary": "#ffffff",
+      "secondary": "#a1a1aa",
+      "disabled": "#52525b"
+    },
+    "primary": {
+      "main": "#c19b6c",
+      "hover": "#a8865c",
+      "foreground": "#000000"
+    },
+    "border": {
+      "default": "#27272a",
+      "focus": "#c19b6c"
+    }
+  },
+  "typography": {
+    "headings": {
+      "fontFamily": "Cormorant Garamond, serif",
+      "weights": [400, 600, 700],
+      "tracking": "tracking-tight"
+    },
+    "body": {
+      "fontFamily": "Manrope, sans-serif",
+      "weights": [300, 400, 500, 600],
+      "tracking": "tracking-normal"
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl font-semibold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-medium tracking-tight",
+      "body": "text-base leading-relaxed text-zinc-400",
+      "overline": "text-xs font-semibold uppercase tracking-[0.2em] text-[#c19b6c]"
+    }
+  },
+  "spacing_and_layout": {
+    "marketing": {
+      "padding": "py-24 md:py-32",
+      "grid": "grid-cols-1 md:grid-cols-12 gap-8 lg:gap-12"
+    },
+    "dashboard": {
+      "padding": "p-6 md:p-8",
+      "grid": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6"
+    },
+    "corners": "rounded-sm",
+    "cards": "bg-[#141417] border border-zinc-800"
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#c19b6c] text-black hover:bg-[#a8865c] rounded-sm transition-colors",
+      "secondary": "bg-transparent border border-zinc-700 text-white hover:border-[#c19b6c] hover:text-[#c19b6c] rounded-sm transition-colors"
+    },
+    "inputs": {
+      "base": "bg-[#0a0a0c] border border-zinc-800 rounded-sm text-white focus:border-[#c19b6c] focus:ring-1 focus:ring-[#c19b6c] transition-all"
+    },
+    "header": {
+      "base": "fixed w-full top-0 z-50 bg-[#0a0a0c]/80 backdrop-blur-xl border-b border-white/5"
+    }
+  },
+  "media": {
+    "hero": [
+      {
+        "url": "https://images.unsplash.com/photo-1773904215697-e6c21fc27ac2?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc3NjQyMDMzNXww&ixlib=rb-4.1.0&q=85",
+        "description": "Luxurious barber chairs and sinks in a dimly lit salon",
+        "category": "hero_background"
+      }
+    ],
+    "services": [
+      {
+        "url": "https://images.unsplash.com/photo-1761148438883-e34e0289a214?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzh8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjB0b29scyUyMHN0cmFpZ2h0JTIwcmF6b3J8ZW58MHx8fHwxNzc2NDIwMzMxfDA&ixlib=rb-4.1.0&q=85",
+        "description": "Barber shaves man's beard with straight razor",
+        "category": "service_highlight"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1543500810-0594d9731536?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxiYXJiZXJzaG9wJTIwaW50ZXJpb3IlMjBkYXJrfGVufDB8fHx8MTc3NjQyMDMzMXww&ixlib=rb-4.1.0&q=85",
+        "description": "turned-on Barber shop neon signage at night",
+        "category": "interior_vibe"
+      }
+    ],
+    "team": [
+      {
+        "url": "https://images.unsplash.com/photo-1703792684940-a05aa0f1188f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjBwb3J0cmFpdCUyMG1hbnxlbnwwfHx8fDE3NzY0MjAzMzF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "a man getting his hair cut by a barber",
+        "category": "barber_portrait"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxiYXJiZXIlMjBwb3J0cmFpdCUyMG1hbnxlbnwwfHx8fDE3NzY0MjAzMzF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "man sitting on barber's chair",
+        "category": "barber_portrait"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1582771498000-8ad44e6c84db?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwzfHxiYXJiZXIlMjBwb3J0cmFpdCUyMG1hbnxlbnwwfHx8fDE3NzY0MjAzMzF8MA&ixlib=rb-4.1.0&q=85",
+        "description": "a man getting a haircut at a barber shop",
+        "category": "barber_portrait"
+      }
+    ]
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "light, thin strokes, 1.5px width"
+  },
+  "motion": {
+    "hover": "transition-all duration-300 ease-in-out",
+    "page_transition": "opacity-0 to opacity-100 over 500ms"
+  },
+  "instructions_to_main_agent": [
+    "Use pure HTML + Tailwind for the marketing landing page structure.",
+    "Do NOT use 'Inter' for headings. Install and use Cormorant Garamond for Headings and Manrope for body text via next/font or Google Fonts.",
+    "Implement the dark theme globally.",
+    "In the booking flow, use Shadcn components (customized to remove the 'Vercel' look, matching the #C19B6C accent and dark borders).",
+    "For the hero section, use the provided hero_background image with a bg-black/60 overlay for text legibility. Ensure text has sufficient contrast.",
+    "Admin and Customer dashboards should use the bento/control-room grid layout with cards using the defined bg-[#141417] and zinc-800 borders.",
+    "Include 'data-testid' attributes on all interactive elements (buttons, inputs, links)."
+  ]
+}
